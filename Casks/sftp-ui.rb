@@ -1,7 +1,7 @@
 cask "sftp-ui" do
   # version/sha256 由 script/sync.sh 依据 oroiteS/sftp-ui 最新 Release 自动更新
-  version "0.1.0"
-  sha256 "5a7fd24e9f0b6f517d1260bb02dfc0ad6d53a46429dcc67ee59b34a752ac5cb1"
+  version "0.1.1"
+  sha256 "de8b0022ecb61d2f729172e53971079e20f196d25c8a541b158a44f7967e9e1c"
 
   url "https://github.com/oroiteS/sftp-ui/releases/download/v#{version}/SFTPUI-#{version}.dmg"
   name "SFTP UI"
