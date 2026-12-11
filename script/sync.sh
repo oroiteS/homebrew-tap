@@ -8,6 +8,7 @@ declare -A UPSTREAM=(
   [todolite]="oroiteS/todo"
   [feiwu]="oroiteS/quark-downloader"
   [openwithpanel]="oroiteS/openwithpanel"
+  [sftp-ui]="oroiteS/sftp-ui"
 )
 declare -A ASSET_PREFIX=(
   [todolite]="TodoLite"   # 资产命名:TodoLite_<版本>_aarch64.dmg / _x64.dmg
@@ -16,6 +17,7 @@ declare -A ASSET_PREFIX=(
 declare -A ASSET_TEMPLATE=(
   [feiwu]="feiwu-v{version}-macos-universal.dmg"
   [openwithpanel]="OpenWithPanel-{version}.dmg"
+  [sftp-ui]="SFTPUI-{version}.dmg"
 )
 
 git config user.name "github-actions[bot]"

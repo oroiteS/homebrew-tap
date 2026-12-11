@@ -69,6 +69,27 @@ xattr -dr com.apple.quarantine /Applications/OpenWithPanel.app
 > `caveats`),复制执行一次即可,否则首次打开提示「已损坏」。App 内置的
 > OpenWithPanel Helper 在 bundle 内部,`-dr` 递归会一并去掉它的隔离标记。
 
+### sftp-ui
+
+面向 macOS 的原生双栏 SFTP 可视化文件管理工具(SwiftUI + Go `sftp-core`),支持
+多标签双栏浏览、读取 `~/.ssh/config` 与 Keychain 凭据、拖拽传输与冲突处理、
+实时限速、文件夹 `tar.gz` 流式打包传输及目录差异对比同步,上游
+[oroiteS/sftp-ui](https://github.com/oroiteS/sftp-ui)。
+
+要求 macOS 15 Sequoia 或更高版本(Universal 通用包,Apple Silicon 与 Intel 通用)。
+
+安装:
+
+```bash
+brew install --cask oroiteS/tap/sftp-ui
+xattr -dr com.apple.quarantine /Applications/SFTPUI.app
+```
+
+> [!NOTE]
+> 未签名公证,`brew install` 结束时会直接打印上面这条 `xattr` 命令(cask 的
+> `caveats`),复制执行一次即可,否则首次打开提示「已损坏」。App 内置的
+> `sftp-core` 引擎位于 `Contents/Helpers/` 目录,`-dr` 递归会一并去掉它的隔离标记。
+
 ## 自动同步
 
 `.github/workflows/sync.yml` 按 cron `*/30 * * * *`(即每 30 分钟)运行
