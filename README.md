@@ -90,10 +90,29 @@ xattr -dr com.apple.quarantine /Applications/SFTPUI.app
 > `caveats`),复制执行一次即可,否则首次打开提示「已损坏」。App 内置的
 > `sftp-core` 引擎位于 `Contents/Helpers/` 目录,`-dr` 递归会一并去掉它的隔离标记。
 
+### yetease-music
+
+基于 Rust 和 Flutter 的第三方网易云音乐客户端，上游
+[oroiteS/YetEaseMusic](https://github.com/oroiteS/YetEaseMusic)，fork 自
+[Gloridust/YetEaseMusic](https://github.com/Gloridust/YetEaseMusic)。
+
+要求 macOS 12 Monterey 或更高版本。Universal DMG 支持 Apple Silicon 和 Intel。
+
+安装并在首次打开前移除隔离标记
+
+```bash
+brew install --cask oroiteS/tap/yetease-music
+xattr -dr com.apple.quarantine "/Applications/YetEase Music.app"
+```
+
+> [!NOTE]
+> 应用尚未经过 Apple 公证。请确认安装包来源可信后再执行 `xattr` 命令。
+> 首个 macOS 版本发布并由 tap 同步后即可安装。
+
 ## 自动同步
 
 `.github/workflows/sync.yml` 按 cron `*/30 * * * *`(即每 30 分钟)运行
-`script/sync.sh`:读取各上游仓库的最新 Release,自动更新对应 cask 的 `version`
+`script/sync.sh`:从各仓库最近 20 次发布中选取包含所需 DMG 的最新正式版，自动更新对应 cask 的 `version`
 与 `sha256` 并提交(sha256 优先取 GitHub API 的 asset `digest` 字段,缺失时
 下载兜底计算)。
 
