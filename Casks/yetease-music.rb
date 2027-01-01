@@ -1,7 +1,7 @@
 cask "yetease-music" do
   # 首次发布通用 DMG 后，script/sync.sh 会自动填入版本与校验和。
-  version "0.2.16"
-  sha256 "8d9866204497d8f2f8f0372a59d3442dc0536dd43392bad252a185c5b312475d"
+  version "0.2.17"
+  sha256 "e0a166ca9ba88b526cdbacea1b9204c7c2b1cdd082c8f15bc3d6a571949c845f"
 
   url "https://github.com/oroiteS/YetEaseMusic/releases/download/v#{version}/yetease-music-#{version}-macos-universal.dmg"
   name "YetEase Music"
