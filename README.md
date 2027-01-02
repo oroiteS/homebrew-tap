@@ -32,7 +32,7 @@ xattr -dr com.apple.quarantine /Applications/TodoLite.app
 
 ### feiwu
 
-夸克网盘分享链接解析下载器(Go + Wails 原生窗口),上游
+夸克网盘下载器(Rust + GPUI 原生桌面端),上游
 [oroiteS/quark-downloader](https://github.com/oroiteS/quark-downloader)。
 
 安装:
@@ -44,8 +44,8 @@ xattr -dr com.apple.quarantine /Applications/feiwu.app
 
 > [!NOTE]
 > 同样未签名公证,首次打开前需执行一次 `xattr -dr com.apple.quarantine
-> /Applications/feiwu.app`,否则提示「已损坏」。dmg 为 universal 单文件,
-> Apple Silicon 与 Intel 通用。
+> /Applications/feiwu.app`,否则提示「已损坏」。当前 DMG 为 Apple Silicon
+> (`arm64`) 版本,要求 macOS 11 Big Sur 或更高版本。
 
 ### openwithpanel
 

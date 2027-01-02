@@ -14,9 +14,9 @@ declare -A UPSTREAM=(
 declare -A ASSET_PREFIX=(
   [todolite]="TodoLite"   # 资产命名:TodoLite_<版本>_aarch64.dmg / _x64.dmg
 )
-# universal 单文件资产(单 sha256):ASSET_TEMPLATE 里写完整资产名模板。
+# 单文件资产(单 sha256):ASSET_TEMPLATE 里写完整资产名模板（支持 {version} 占位）。
 declare -A ASSET_TEMPLATE=(
-  [feiwu]="feiwu-v{version}-macos-universal.dmg"
+  [feiwu]="feiwu-macos.dmg"
   [openwithpanel]="OpenWithPanel-{version}.dmg"
   [sftp-ui]="SFTPUI-{version}.dmg"
   [yetease-music]="yetease-music-{version}-macos-universal.dmg"
